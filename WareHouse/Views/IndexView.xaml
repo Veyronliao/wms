@@ -1,0 +1,411 @@
+﻿<UserControl x:Class="WareHouseManagerSystem.Views.IndexView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:WareHouseManagerSystem.Views"
+             xmlns:vm="clr-namespace:WareHouseManagerSystem.ViewModels"
+             mc:Ignorable="d" 
+             d:DataContext="{d:DesignInstance vm:IndexViewModel}"
+             d:DesignHeight="800" d:DesignWidth="1500">
+    <UserControl.Resources>
+
+        <!-- 卡片样式 -->
+        <Style x:Key="DashboardCard" TargetType="Border">
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="CornerRadius" Value="10"/>
+            <Setter Property="Padding" Value="18"/>
+            <Setter Property="Margin" Value="6"/>
+            <Setter Property="BorderBrush" Value="#E5E7EB"/>
+            <Setter Property="BorderThickness" Value="1"/>
+        </Style>
+
+        <!-- 卡片标题 -->
+        <Style x:Key="CardTitle" TargetType="TextBlock">
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Foreground" Value="#6B7280"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+        </Style>
+
+        <!-- 卡片数字 -->
+        <Style x:Key="CardValue" TargetType="TextBlock">
+            <Setter Property="FontSize" Value="28"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="#263238"/>
+            <Setter Property="Margin" Value="0,15,0,8"/>
+        </Style>
+
+        <!-- 卡片说明 -->
+        <Style x:Key="CardDescription" TargetType="TextBlock">
+            <Setter Property="FontSize" Value="12"/>
+            <Setter Property="Foreground" Value="#9CA3AF"/>
+        </Style>
+
+    </UserControl.Resources>
+    <Grid Background="#F3F6FB">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="75"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- 顶部欢迎栏 -->
+        <Border Grid.Row="0"
+                Background="White"
+                CornerRadius="8"
+                Margin="8"
+                Padding="18,0"
+                BorderBrush="#E5E7EB"
+                BorderThickness="1">
+
+            <DockPanel LastChildFill="True">
+
+                <StackPanel DockPanel.Dock="Left"
+                            VerticalAlignment="Center">
+
+                    <TextBlock Text="仓储管理系统"
+                               FontSize="20"
+                               FontWeight="Bold"
+                               Foreground="#263238"/>
+
+                    <TextBlock Text="欢迎使用仓储管理平台"
+                               FontSize="12"
+                               Foreground="#9CA3AF"
+                               Margin="0,5,0,0"/>
+                </StackPanel>
+
+                <StackPanel DockPanel.Dock="Right"
+                            VerticalAlignment="Center">
+
+                    <TextBlock Text="{Binding CurrentDate}"
+                               FontSize="14"
+                               Foreground="#6B7280"
+                               HorizontalAlignment="Right"/>
+
+                    <TextBlock Text="管理驾驶舱"
+                               FontSize="12"
+                               Foreground="#9CA3AF"
+                               HorizontalAlignment="Right"
+                               Margin="0,5,0,0"/>
+                </StackPanel>
+
+            </DockPanel>
+        </Border>
+
+        <!-- 核心数据 -->
+        <Grid Grid.Row="1" Margin="5,5,5,0">
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="35"/>
+                <RowDefinition Height="150"/>
+            </Grid.RowDefinitions>
+
+            <TextBlock Text="核心数据"
+                       FontSize="16"
+                       FontWeight="SemiBold"
+                       Foreground="#263238"
+                       VerticalAlignment="Center"
+                       Margin="10,0"/>
+
+            <UniformGrid Grid.Row="1" Columns="4">
+
+                <!-- 物资总数 -->
+                <Border Style="{StaticResource DashboardCard}">
+                    <StackPanel>
+                        <DockPanel>
+                            <TextBlock Text="物资总数"
+                                       Style="{StaticResource CardTitle}"/>
+
+                            <TextBlock Text="▦"
+                                       FontSize="22"
+                                       Foreground="#2563EB"
+                                       DockPanel.Dock="Right"/>
+                        </DockPanel>
+
+                        <TextBlock Text="{Binding CargoCount}"
+                                   Style="{StaticResource CardValue}"/>
+
+                        <TextBlock Text="系统登记物资数量"
+                                   Style="{StaticResource CardDescription}"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- 仓库数量 -->
+                <Border Style="{StaticResource DashboardCard}">
+                    <StackPanel>
+                        <DockPanel>
+                            <TextBlock Text="仓库数量"
+                                       Style="{StaticResource CardTitle}"/>
+
+                            <TextBlock Text="▣"
+                                       FontSize="22"
+                                       Foreground="#0891B2"
+                                       DockPanel.Dock="Right"/>
+                        </DockPanel>
+
+                        <TextBlock Text="{Binding WarehouseCount}"
+                                   Style="{StaticResource CardValue}"/>
+
+                        <TextBlock Text="当前管理仓库数量"
+                                   Style="{StaticResource CardDescription}"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- 供应商数量 -->
+                <Border Style="{StaticResource DashboardCard}">
+                    <StackPanel>
+                        <DockPanel>
+                            <TextBlock Text="供应商数量"
+                                       Style="{StaticResource CardTitle}"/>
+
+                            <TextBlock Text="♙"
+                                       FontSize="22"
+                                       Foreground="#7C3AED"
+                                       DockPanel.Dock="Right"/>
+                        </DockPanel>
+
+                        <TextBlock Text="{Binding SupplierCount}"
+                                   Style="{StaticResource CardValue}"/>
+
+                        <TextBlock Text="合作供应商总数"
+                                   Style="{StaticResource CardDescription}"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- 客户数量 -->
+                <Border Style="{StaticResource DashboardCard}">
+                    <StackPanel>
+                        <DockPanel>
+                            <TextBlock Text="客户数量"
+                                       Style="{StaticResource CardTitle}"/>
+
+                            <TextBlock Text="♧"
+                                       FontSize="22"
+                                       Foreground="#D97706"
+                                       DockPanel.Dock="Right"/>
+                        </DockPanel>
+
+                        <TextBlock Text="{Binding CustomerCount}"
+                                   Style="{StaticResource CardValue}"/>
+
+                        <TextBlock Text="客户档案总数"
+                                   Style="{StaticResource CardDescription}"/>
+                    </StackPanel>
+                </Border>
+
+            </UniformGrid>
+        </Grid>
+
+        <!-- 业务数据 -->
+        <Grid Grid.Row="2" Margin="5,5,5,0">
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="35"/>
+                <RowDefinition Height="150"/>
+            </Grid.RowDefinitions>
+
+            <TextBlock Text="业务统计"
+                       FontSize="16"
+                       FontWeight="SemiBold"
+                       Foreground="#263238"
+                       VerticalAlignment="Center"
+                       Margin="10,0"/>
+
+            <UniformGrid Grid.Row="1" Columns="4">
+
+                <!-- 今日入库 -->
+                <Border Style="{StaticResource DashboardCard}">
+                    <StackPanel>
+                        <TextBlock Text="今日入库单"
+                                   Style="{StaticResource CardTitle}"/>
+
+                        <TextBlock Text="{Binding TodayInstoreCount}"
+                                   Style="{StaticResource CardValue}"
+                                   Foreground="#059669"/>
+
+                        <TextBlock Text="今日完成入库单数量"
+                                   Style="{StaticResource CardDescription}"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- 今日出库 -->
+                <Border Style="{StaticResource DashboardCard}">
+                    <StackPanel>
+                        <TextBlock Text="今日出库单"
+                                   Style="{StaticResource CardTitle}"/>
+
+                        <TextBlock Text="{Binding TodayOutstoreCount}"
+                                   Style="{StaticResource CardValue}"
+                                   Foreground="#2563EB"/>
+
+                        <TextBlock Text="今日完成出库单数量"
+                                   Style="{StaticResource CardDescription}"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- 库存总量 -->
+                <Border Style="{StaticResource DashboardCard}">
+                    <StackPanel>
+                        <TextBlock Text="库存总量"
+                                   Style="{StaticResource CardTitle}"/>
+
+                        <TextBlock Text="{Binding TotalStock}"
+                                   Style="{StaticResource CardValue}"/>
+
+                        <TextBlock Text="当前库存物资总数量"
+                                   Style="{StaticResource CardDescription}"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- 库存预警 -->
+                <Border Style="{StaticResource DashboardCard}">
+                    <StackPanel>
+                        <TextBlock Text="库存预警"
+                                   Style="{StaticResource CardTitle}"/>
+
+                        <TextBlock Text="{Binding LowStockCount}"
+                                   Style="{StaticResource CardValue}"
+                                   Foreground="#DC2626"/>
+
+                        <TextBlock Text="低库存物资数量"
+                                   Style="{StaticResource CardDescription}"/>
+                    </StackPanel>
+                </Border>
+
+            </UniformGrid>
+        </Grid>
+
+        <!-- 下方业务区域 -->
+        <Grid Grid.Row="3" Margin="5">
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="2*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- 最近入库记录 -->
+            <Border Grid.Column="0"
+                    Style="{StaticResource DashboardCard}">
+
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="35"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+
+                    <TextBlock Text="最近入库记录"
+                               FontSize="15"
+                               FontWeight="SemiBold"
+                               Foreground="#263238"
+                               VerticalAlignment="Center"/>
+
+                    <DataGrid Grid.Row="1"
+                              ItemsSource="{Binding RecentInstores}"
+                              AutoGenerateColumns="False"
+                              CanUserAddRows="False"
+                              IsReadOnly="True"
+                              HeadersVisibility="Column"
+                              GridLinesVisibility="Horizontal"
+                              RowHeight="38"
+                              Background="White"
+                              BorderThickness="0"
+                              AlternatingRowBackground="#F9FAFB">
+
+                        <DataGrid.Columns>
+
+                            <DataGridTextColumn Header="入库单号"
+                                                Binding="{Binding Number}"
+                                                Width="*"/>
+
+                            <DataGridTextColumn Header="物资名称"
+                                                Binding="{Binding CargoName}"
+                                                Width="*"/>
+
+                            <DataGridTextColumn Header="入库数量"
+                                                Binding="{Binding Quantity}"
+                                                Width="100"/>
+
+                            <DataGridTextColumn Header="入库时间"
+                                                Binding="{Binding InstoreTime, StringFormat={}{0:yyyy-MM-dd}}"
+                                                Width="130"/>
+
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </Grid>
+            </Border>
+
+            <!-- 库存预警 -->
+            <Border Grid.Column="1"
+                    Style="{StaticResource DashboardCard}">
+
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="35"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+
+                    <DockPanel>
+                        <TextBlock Text="库存预警"
+                                   FontSize="15"
+                                   FontWeight="SemiBold"
+                                   Foreground="#263238"
+                                   VerticalAlignment="Center"/>
+
+                        <TextBlock Text="需要关注"
+                                   Foreground="#DC2626"
+                                   FontSize="12"
+                                   VerticalAlignment="Center"
+                                   HorizontalAlignment="Right"/>
+                    </DockPanel>
+
+                    <ListView Grid.Row="1"
+                              ItemsSource="{Binding LowStockItems}"
+                              BorderThickness="0"
+                              Background="White"
+                              ScrollViewer.HorizontalScrollBarVisibility="Disabled">
+
+                        <ListView.ItemTemplate>
+                            <DataTemplate>
+
+                                <Border BorderBrush="#F3F4F6"
+                                        BorderThickness="0,0,0,1"
+                                        Padding="8">
+
+                                    <Grid>
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="*"/>
+                                            <ColumnDefinition Width="Auto"/>
+                                        </Grid.ColumnDefinitions>
+
+                                        <StackPanel>
+                                            <TextBlock Text="{Binding CargoName}"
+                                                       FontSize="13"
+                                                       Foreground="#374151"/>
+
+                                            <TextBlock Text="{Binding WarehouseName}"
+                                                       FontSize="11"
+                                                       Foreground="#9CA3AF"
+                                                       Margin="0,4,0,0"/>
+                                        </StackPanel>
+
+                                        <TextBlock Grid.Column="1"
+                                                   Text="{Binding Quantity}"
+                                                   Foreground="#DC2626"
+                                                   FontWeight="SemiBold"
+                                                   VerticalAlignment="Center"/>
+
+                                    </Grid>
+                                </Border>
+
+                            </DataTemplate>
+                        </ListView.ItemTemplate>
+                    </ListView>
+                </Grid>
+            </Border>
+
+        </Grid>
+
+    </Grid>
+</UserControl>

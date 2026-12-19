@@ -1,0 +1,18 @@
+﻿using AutoMapper;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace WareHouseManagerSystem.Mapping
+{
+    public static class AutoMapperHelper
+    {
+        private static readonly IMapper _mapper = new MapperConfiguration(cfg =>
+        {
+            cfg.CreateMap<LocationDto, Location>();
+            cfg.CreateMap<Location, LocationDto>();
+        }).CreateMapper();
+    }
+}

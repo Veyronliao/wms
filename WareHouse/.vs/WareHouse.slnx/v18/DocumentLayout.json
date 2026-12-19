@@ -1,0 +1,412 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|solutionrelative:viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|c:\\users\\veyron\\desktop\\wpf\\warehouse\\views\\inventorypage.xaml||{CD07C22A-D51F-4064-AFDB-10CD01D91020}",
+      "RelativeMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|solutionrelative:views\\inventorypage.xaml||{CD07C22A-D51F-4064-AFDB-10CD01D91020}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\views\\supplierview.xaml||{CD07C22A-D51F-4064-AFDB-10CD01D91020}",
+      "RelativeMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|solutionrelative:views\\supplierview.xaml||{CD07C22A-D51F-4064-AFDB-10CD01D91020}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\views\\mainview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|solutionrelative:views\\mainview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\viewmodels\\inventoryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|solutionrelative:viewmodels\\inventoryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\views\\loginview.xaml||{CD07C22A-D51F-4064-AFDB-10CD01D91020}",
+      "RelativeMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|solutionrelative:views\\loginview.xaml||{CD07C22A-D51F-4064-AFDB-10CD01D91020}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\views\\instoreorderview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|solutionrelative:views\\instoreorderview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\dal\\instorerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|solutionrelative:dal\\instorerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\dto\\instoreorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|solutionrelative:dto\\instoreorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\dto\\instoredto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|solutionrelative:dto\\instoredto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\mainwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|solutionrelative:mainwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\mainwindow.xaml||{CD07C22A-D51F-4064-AFDB-10CD01D91020}",
+      "RelativeMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|solutionrelative:mainwindow.xaml||{CD07C22A-D51F-4064-AFDB-10CD01D91020}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\views\\indexview.xaml||{CD07C22A-D51F-4064-AFDB-10CD01D91020}",
+      "RelativeMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|solutionrelative:views\\indexview.xaml||{CD07C22A-D51F-4064-AFDB-10CD01D91020}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\views\\cargoview.xaml||{CD07C22A-D51F-4064-AFDB-10CD01D91020}",
+      "RelativeMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|solutionrelative:views\\cargoview.xaml||{CD07C22A-D51F-4064-AFDB-10CD01D91020}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\views\\warehouseview.xaml||{CD07C22A-D51F-4064-AFDB-10CD01D91020}",
+      "RelativeMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|solutionrelative:views\\warehouseview.xaml||{CD07C22A-D51F-4064-AFDB-10CD01D91020}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\views\\outstoreorderview.xaml||{CD07C22A-D51F-4064-AFDB-10CD01D91020}",
+      "RelativeMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|solutionrelative:views\\outstoreorderview.xaml||{CD07C22A-D51F-4064-AFDB-10CD01D91020}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\views\\instoreview.xaml||{CD07C22A-D51F-4064-AFDB-10CD01D91020}",
+      "RelativeMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|solutionrelative:views\\instoreview.xaml||{CD07C22A-D51F-4064-AFDB-10CD01D91020}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\views\\outstoreview.xaml||{CD07C22A-D51F-4064-AFDB-10CD01D91020}",
+      "RelativeMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|solutionrelative:views\\outstoreview.xaml||{CD07C22A-D51F-4064-AFDB-10CD01D91020}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\viewmodels\\instoreviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|solutionrelative:viewmodels\\instoreviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\viewmodels\\outstoreviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|solutionrelative:viewmodels\\outstoreviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\obj\\Debug\\Views\\InstoreOrderView.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:obj\\Debug\\Views\\InstoreOrderView.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\viewmodels\\locationviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|solutionrelative:viewmodels\\locationviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\mapping\\automapperhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|solutionrelative:mapping\\automapperhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\mapping\\cargomappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E3DDD15-BF72-45CF-BAD3-37720B0B978C}|WareHouseManagerSystem.csproj|solutionrelative:mapping\\cargomappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InventoryPage.xaml",
+              "DocumentMoniker": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\Views\\InventoryPage.xaml",
+              "RelativeDocumentMoniker": "Views\\InventoryPage.xaml",
+              "ToolTip": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\Views\\InventoryPage.xaml",
+              "RelativeToolTip": "Views\\InventoryPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-18T04:46:35.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-17T14:50:10.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoginView.xaml",
+              "DocumentMoniker": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\Views\\LoginView.xaml",
+              "RelativeDocumentMoniker": "Views\\LoginView.xaml",
+              "ToolTip": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\Views\\LoginView.xaml",
+              "RelativeToolTip": "Views\\LoginView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-17T07:41:07.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "InstoreRepository.cs",
+              "DocumentMoniker": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\DAL\\InstoreRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\InstoreRepository.cs",
+              "ToolTip": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\DAL\\InstoreRepository.cs",
+              "RelativeToolTip": "DAL\\InstoreRepository.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAcwDkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T06:47:59.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "InstoreOrderDto.cs",
+              "DocumentMoniker": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\DTO\\InstoreOrderDto.cs",
+              "RelativeDocumentMoniker": "DTO\\InstoreOrderDto.cs",
+              "ToolTip": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\DTO\\InstoreOrderDto.cs",
+              "RelativeToolTip": "DTO\\InstoreOrderDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T06:47:08.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "InstoreDto.cs",
+              "DocumentMoniker": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\DTO\\InstoreDto.cs",
+              "RelativeDocumentMoniker": "DTO\\InstoreDto.cs",
+              "ToolTip": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\DTO\\InstoreDto.cs",
+              "RelativeToolTip": "DTO\\InstoreDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T06:46:35.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T06:44:56.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IndexView.xaml",
+              "DocumentMoniker": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\Views\\IndexView.xaml",
+              "RelativeDocumentMoniker": "Views\\IndexView.xaml",
+              "ToolTip": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\Views\\IndexView.xaml",
+              "RelativeToolTip": "Views\\IndexView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-17T06:19:24.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SupplierView.xaml",
+              "DocumentMoniker": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\Views\\SupplierView.xaml",
+              "RelativeDocumentMoniker": "Views\\SupplierView.xaml",
+              "ToolTip": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\Views\\SupplierView.xaml",
+              "RelativeToolTip": "Views\\SupplierView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-16T15:41:37.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "WareHouseView.xaml",
+              "DocumentMoniker": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\Views\\WareHouseView.xaml",
+              "RelativeDocumentMoniker": "Views\\WareHouseView.xaml",
+              "ToolTip": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\Views\\WareHouseView.xaml",
+              "RelativeToolTip": "Views\\WareHouseView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-16T09:13:12.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CargoView.xaml",
+              "DocumentMoniker": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\Views\\CargoView.xaml",
+              "RelativeDocumentMoniker": "Views\\CargoView.xaml",
+              "ToolTip": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\Views\\CargoView.xaml",
+              "RelativeToolTip": "Views\\CargoView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-16T06:43:26.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "InstoreView.xaml",
+              "DocumentMoniker": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\Views\\InstoreView.xaml",
+              "RelativeDocumentMoniker": "Views\\InstoreView.xaml",
+              "ToolTip": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\Views\\InstoreView.xaml",
+              "RelativeToolTip": "Views\\InstoreView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-15T04:54:30.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "OutStoreView.xaml",
+              "DocumentMoniker": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\Views\\OutStoreView.xaml",
+              "RelativeDocumentMoniker": "Views\\OutStoreView.xaml",
+              "ToolTip": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\Views\\OutStoreView.xaml",
+              "RelativeToolTip": "Views\\OutStoreView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-15T14:20:29.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAACYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T06:28:06.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainView.xaml",
+              "DocumentMoniker": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\Views\\MainView.xaml",
+              "RelativeDocumentMoniker": "Views\\MainView.xaml",
+              "ToolTip": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\Views\\MainView.xaml",
+              "RelativeToolTip": "Views\\MainView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-17T06:44:39.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "InventoryViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\ViewModels\\InventoryViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\InventoryViewModel.cs",
+              "ToolTip": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\ViewModels\\InventoryViewModel.cs",
+              "RelativeToolTip": "ViewModels\\InventoryViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T04:47:52.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "InstoreOrderView.xaml",
+              "DocumentMoniker": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\Views\\InstoreOrderView.xaml",
+              "RelativeDocumentMoniker": "Views\\InstoreOrderView.xaml",
+              "ToolTip": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\Views\\InstoreOrderView.xaml",
+              "RelativeToolTip": "Views\\InstoreOrderView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-17T07:22:57.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OutstoreOrderView.xaml",
+              "DocumentMoniker": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\Views\\OutstoreOrderView.xaml",
+              "RelativeDocumentMoniker": "Views\\OutstoreOrderView.xaml",
+              "ToolTip": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\Views\\OutstoreOrderView.xaml",
+              "RelativeToolTip": "Views\\OutstoreOrderView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-16T07:15:05.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-16T09:22:41.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "OutStoreViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\ViewModels\\OutStoreViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\OutStoreViewModel.cs",
+              "ToolTip": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\ViewModels\\OutStoreViewModel.cs",
+              "RelativeToolTip": "ViewModels\\OutStoreViewModel.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAUwBgAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-15T14:21:03.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AutoMapperHelper.cs",
+              "DocumentMoniker": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\Mapping\\AutoMapperHelper.cs",
+              "RelativeDocumentMoniker": "Mapping\\AutoMapperHelper.cs",
+              "ToolTip": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\Mapping\\AutoMapperHelper.cs",
+              "RelativeToolTip": "Mapping\\AutoMapperHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-15T08:15:27.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "InstoreViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\ViewModels\\InstoreViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\InstoreViewModel.cs",
+              "ToolTip": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\ViewModels\\InstoreViewModel.cs",
+              "RelativeToolTip": "ViewModels\\InstoreViewModel.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAWwBQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-15T04:57:01.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CargoMappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\Mapping\\CargoMappingProfile.cs",
+              "RelativeDocumentMoniker": "Mapping\\CargoMappingProfile.cs",
+              "ToolTip": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\Mapping\\CargoMappingProfile.cs",
+              "RelativeToolTip": "Mapping\\CargoMappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwCUAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-15T08:16:27.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "LocationViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\ViewModels\\LocationViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\LocationViewModel.cs",
+              "ToolTip": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\ViewModels\\LocationViewModel.cs",
+              "RelativeToolTip": "ViewModels\\LocationViewModel.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAgwIgAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-15T06:23:08.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "InstoreOrderView.g.cs",
+              "DocumentMoniker": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\obj\\Debug\\Views\\InstoreOrderView.g.cs",
+              "RelativeDocumentMoniker": "obj\\Debug\\Views\\InstoreOrderView.g.cs",
+              "ToolTip": "C:\\Users\\veyron\\Desktop\\wpf\\WareHouse\\obj\\Debug\\Views\\InstoreOrderView.g.cs",
+              "RelativeToolTip": "obj\\Debug\\Views\\InstoreOrderView.g.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAMwCUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T06:06:38.766Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

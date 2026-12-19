@@ -1,0 +1,28 @@
+﻿<mah:MetroWindow
+    x:Class="WareHouseManagerSystem.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:local="clr-namespace:WareHouse"
+    xmlns:mah="http://metro.mahapps.com/winfx/xaml/controls"
+    mc:Ignorable="d"
+
+    Title="仓储管理系统"
+
+    Width="1366"
+    Height="850"
+
+    MinWidth="1100"
+    MinHeight="700"
+
+    WindowStartupLocation="CenterScreen"
+    WindowState="Maximized"
+
+    Background="{StaticResource BackgroundColor}">
+
+    <Grid>
+        <ContentControl x:Name="container"/>
+    </Grid>
+
+</mah:MetroWindow>

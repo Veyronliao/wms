@@ -1,0 +1,312 @@
+﻿<UserControl x:Class="WareHouseManagerSystem.Views.OutstoreOrderView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:WareHouseManagerSystem.Views"
+             xmlns:vm="clr-namespace:WareHouseManagerSystem.ViewModels"
+             d:DataContext="{d:DesignData vm:InstoreViewModel}"
+             xmlns:i="http://schemas.microsoft.com/xaml/behaviors"
+             xmlns:Dialog="clr-namespace:MahApps.Metro.Controls.Dialogs;assembly=MahApps.Metro"                                        
+             Dialog:DialogParticipation.Register="{Binding}"
+             mc:Ignorable="d" 
+             d:DesignHeight="800" d:DesignWidth="1300">
+    <i:Interaction.Triggers>
+        <i:EventTrigger EventName="Loaded">
+            <i:InvokeCommandAction Command="{Binding LoadedInstoreOrderCommand}"></i:InvokeCommandAction>
+        </i:EventTrigger>
+    </i:Interaction.Triggers>
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <!-- 页面标题 -->
+            <RowDefinition Height="60"/>
+
+            <!-- 左右区域标题 -->
+            <RowDefinition Height="48"/>
+
+            <!-- 数据区域 -->
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- ================= 页面标题 ================= -->
+        <Border Grid.Row="0"
+            Background="White"
+            CornerRadius="8"
+            Margin="5"
+            BorderBrush="#E5E7EB"
+            BorderThickness="1">
+
+            <StackPanel Orientation="Horizontal"
+                    VerticalAlignment="Center"
+                    Margin="15,0">
+
+                <TextBlock Text="▨"
+                       FontSize="22"
+                       Foreground="#2563EB"
+                       Margin="0,0,10,0"
+                       VerticalAlignment="Center"/>
+
+                <TextBlock Text="出库单管理"
+                       FontSize="18"
+                       FontWeight="SemiBold"
+                       Foreground="#263238"
+                       VerticalAlignment="Center"/>
+
+            </StackPanel>
+        </Border>
+
+        <!-- ================= 左右区域标题 ================= -->
+        <Border Grid.Row="1"
+            Background="White"
+            CornerRadius="8"
+            Margin="5,0,5,5"
+            BorderBrush="#E5E7EB"
+            BorderThickness="1">
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="400"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <!-- 左侧标题 -->
+                <Border Grid.Column="0"
+                    BorderBrush="#E5E7EB"
+                    BorderThickness="0,0,1,0">
+
+                    <StackPanel Orientation="Horizontal"
+                            Margin="15,0"
+                            VerticalAlignment="Center">
+
+                        <TextBlock Text="▨"
+                               Foreground="#2563EB"
+                               FontSize="16"
+                               Margin="0,0,8,0" VerticalAlignment="Center"/>
+
+                        <TextBlock Text="出库单列表"
+                               FontSize="14"
+                               FontWeight="SemiBold"
+                               Foreground="#374151"/>
+
+                    </StackPanel>
+                </Border>
+
+                <!-- 右侧标题 -->
+                <Border Grid.Column="1">
+
+                    <StackPanel Orientation="Horizontal"
+                            Margin="15,0"
+                            VerticalAlignment="Center">
+
+                        <TextBlock Text="▨"
+                               Foreground="#2563EB"
+                               FontSize="17"
+                               Margin="0,0,8,0"/>
+
+                        <TextBlock Text="出库单明细"
+                               FontSize="14"
+                               FontWeight="SemiBold"
+                               Foreground="#374151" VerticalAlignment="Center"/>
+
+                    </StackPanel>
+                </Border>
+            </Grid>
+        </Border>
+
+        <!-- ================= 数据区域 ================= -->
+        <Border Grid.Row="2"
+            Background="White"
+            CornerRadius="8"
+            Margin="5,0,5,5"
+            BorderBrush="#E5E7EB"
+            BorderThickness="1">
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="400"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <!-- ================= 左侧出库单列表 ================= -->
+                <Border Grid.Column="0"
+                    BorderBrush="#E5E7EB"
+                    BorderThickness="0,0,1,0">
+
+                    <ListView ItemsSource="{Binding InstoreOrders}"
+                          Background="White"
+                          BorderThickness="0"
+                          Padding="5"
+                          SelectionMode="Single">
+
+                        <i:Interaction.Triggers>
+                            <i:EventTrigger EventName="SelectionChanged">
+                                <i:InvokeCommandAction
+                                Command="{Binding OutstoreOrderListViewChangedCommand}"/>
+                            </i:EventTrigger>
+                        </i:Interaction.Triggers>
+
+                        <ListView.Resources>
+                            <Style TargetType="GridViewColumnHeader">
+                                <Setter Property="Height" Value="38"/>
+                                <Setter Property="Background" Value="#F3F6FB"/>
+                                <Setter Property="Foreground" Value="#374151"/>
+                                <Setter Property="FontWeight" Value="SemiBold"/>
+                                <Setter Property="HorizontalContentAlignment" Value="Center"/>
+                                <Setter Property="BorderBrush" Value="#E5E7EB"/>
+                            </Style>
+                        </ListView.Resources>
+
+                        <ListView.ItemContainerStyle>
+                            <Style TargetType="ListViewItem">
+                                <Setter Property="Height" Value="42"/>
+                                <Setter Property="HorizontalContentAlignment" Value="Stretch"/>
+                                <Setter Property="VerticalContentAlignment" Value="Center"/>
+                                <Setter Property="Padding" Value="4"/>
+
+                                <Setter Property="Template">
+                                    <Setter.Value>
+                                        <ControlTemplate TargetType="ListViewItem">
+                                            <Border x:Name="Bd"
+                                                Background="Transparent"
+                                                CornerRadius="4"
+                                                Padding="{TemplateBinding Padding}">
+
+                                                <GridViewRowPresenter
+                                                Content="{TemplateBinding Content}"
+                                                Columns="{Binding
+                                                    RelativeSource={RelativeSource
+                                                    AncestorType=ListView},
+                                                    Path=View.Columns}"/>
+
+                                            </Border>
+
+                                            <ControlTemplate.Triggers>
+                                                <Trigger Property="IsMouseOver"
+                                                     Value="True">
+                                                    <Setter TargetName="Bd"
+                                                        Property="Background"
+                                                        Value="#EFF6FF"/>
+                                                </Trigger>
+
+                                                <Trigger Property="IsSelected"
+                                                     Value="True">
+                                                    <Setter TargetName="Bd"
+                                                        Property="Background"
+                                                        Value="#DBEAFE"/>
+                                                </Trigger>
+                                            </ControlTemplate.Triggers>
+                                        </ControlTemplate>
+                                    </Setter.Value>
+                                </Setter>
+                            </Style>
+                        </ListView.ItemContainerStyle>
+
+                        <ListView.View>
+                            <GridView>
+
+                                <GridViewColumn Header="序号"
+                                            Width="55"
+                                            DisplayMemberBinding="{Binding OutstoreNumber}"/>
+
+                                <GridViewColumn Header="出库单号"
+                                            Width="155"
+                                            DisplayMemberBinding="{Binding OutstoreName}"/>
+
+                                <GridViewColumn Header="出库时间"
+                                            Width="150"
+                                            DisplayMemberBinding="{Binding OutstoreTime}"/>
+
+                            </GridView>
+                        </ListView.View>
+                    </ListView>
+                </Border>
+
+                <!-- ================= 右侧出库明细 ================= -->
+                <Border Grid.Column="1"
+                    Background="White"
+                    Padding="5">
+
+                    <DataGrid ItemsSource="{Binding Instores}"
+                          Background="White"
+                          BorderThickness="0"
+                          AutoGenerateColumns="False"
+                          CanUserAddRows="False"
+                          CanUserDeleteRows="False"
+                          CanUserReorderColumns="False"
+                          CanUserResizeRows="False"
+                          HeadersVisibility="Column"
+                          GridLinesVisibility="Horizontal"
+                          HorizontalGridLinesBrush="#F3F4F6"
+                          RowBackground="White"
+                          AlternatingRowBackground="#F9FAFB"
+                          SelectionMode="Single"
+                          SelectionUnit="FullRow">
+
+                        <DataGrid.Resources>
+
+                            <Style TargetType="DataGridColumnHeader">
+                                <Setter Property="Height" Value="38"/>
+                                <Setter Property="Background" Value="#F3F6FB"/>
+                                <Setter Property="Foreground" Value="#374151"/>
+                                <Setter Property="FontWeight" Value="SemiBold"/>
+                                <Setter Property="HorizontalContentAlignment" Value="Center"/>
+                                <Setter Property="BorderBrush" Value="#E5E7EB"/>
+                                <Setter Property="BorderThickness" Value="0,0,1,1"/>
+                            </Style>
+
+                            <Style TargetType="DataGridCell">
+                                <Setter Property="Padding" Value="6,4"/>
+                                <Setter Property="VerticalContentAlignment" Value="Center"/>
+                                <Setter Property="BorderThickness" Value="0"/>
+                            </Style>
+
+                        </DataGrid.Resources>
+
+                        <DataGrid.Columns>
+
+                            <DataGridTextColumn Header="序号"
+                                            Width="55"
+                                            Binding="{Binding Number}"/>
+
+                            <DataGridTextColumn Header="物资名称"
+                                            Width="120"
+                                            Binding="{Binding CargoName}"/>
+
+                            <DataGridTextColumn Header="所属仓库"
+                                            Width="110"
+                                            Binding="{Binding WarehouseName}"/>
+
+                            <DataGridTextColumn Header="所属库位"
+                                            Width="110"
+                                            Binding="{Binding LocationName}"/>
+
+                            <DataGridTextColumn Header="客户"
+                                            Width="110"
+                                            Binding="{Binding CustomerName}"/>
+
+                            <DataGridTextColumn Header="数量"
+                                            Width="80"
+                                            Binding="{Binding Quantity}"/>
+
+                            <DataGridTextColumn Header="单价"
+                                            Width="100"
+                                            Binding="{Binding Prive, StringFormat=N2}"/>
+
+                            <DataGridTextColumn Header="金额"
+                                            Width="110"
+                                            Binding="{Binding TotalPrice, StringFormat=N2}"/>
+
+                            <DataGridTextColumn Header="出库时间"
+                                            Width="150"
+                                            Binding="{Binding OutstoreTime}"/>
+
+                        </DataGrid.Columns>
+
+                    </DataGrid>
+                </Border>
+            </Grid>
+        </Border>
+    </Grid>
+
+</UserControl>
